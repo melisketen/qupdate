@@ -93,6 +93,3 @@ npm run dev
 - Semantic Scholar: Veriyi gösterirken adını ver ve sitesine link ver (sitede yapılıyor).
 - Haberler ve dergiler: Yalnızca başlık, kısa özet ve link saklanır. Tam metin kaynak sitede kalır.
 
-## Önceki sürümden güncelleme
-
-Eski `qupdate.db` dosyan olduğu gibi kullanılabilir; yeni sütunlar backend açılırken otomatik eklenir. `.env` dosyandaki `ANTHROPIC_API_KEY` ve `TRANSLATE_MODEL` satırlarını silebilirsin, artık kullanılmıyor.
